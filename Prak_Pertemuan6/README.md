@@ -1,8 +1,8 @@
 # Praktikum PBO — Pertemuan 6
 ## Materi: Abstract Class, Interface, dan Enum
 
-**Nama:** Muhammad Alfarel Prihadi  
-**NPM:** 4525210083  
+**Nama:** Kahlil Arrumi Kaicil Putera 
+**NPM:** 4525210030  
 **Program Studi:** Teknik Informatika  
 **Universitas:** Universitas Pancasila  
 
