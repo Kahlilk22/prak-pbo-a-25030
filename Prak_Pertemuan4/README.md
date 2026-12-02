@@ -1,8 +1,8 @@
 # Praktikum PBO — Pertemuan 4
 ## Materi: Inheritance dan Polymorphism
 
-**Nama:** Muhammad Alfarel Prihadi  
-**NPM:** 4525210083  
+**Nama:** Kahlil Arrumi kaicil Putera 
+**NPM:** 4525210030  
 **Program Studi:** Teknik Informatika  
 **Universitas:** Universitas Pancasila  
 
