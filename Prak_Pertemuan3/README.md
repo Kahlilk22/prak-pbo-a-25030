@@ -1,8 +1,8 @@
 # Praktikum PBO — Pertemuan 3
 ## Materi: Encapsulation dan Penggunaan Class
 
-**Nama:** Muhammad Alfarel Prihadi  
-**NPM:** 4525210083  
+**Nama:** Kahlil Arrumi kaicil putera 
+**NPM:** 4525210030  
 **Program Studi:** Teknik Informatika  
 **Universitas:** Universitas Pancasila  
 
